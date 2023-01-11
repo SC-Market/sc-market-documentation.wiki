@@ -1,5 +1,5 @@
 # Market
-- [Listing an Item]
+- [Creating a Market Listing](https://github.com/henry232323/sc-market/wiki/Creating-a-Market-Listing)
 
 # Contracting
 - [Contracts]
