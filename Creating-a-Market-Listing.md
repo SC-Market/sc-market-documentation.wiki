@@ -1,5 +1,5 @@
 Creating a market listing is easy. 
-1. Once you've logged in, navigate to the [market page](https://sc-market.space/#/market), click *Create Listing*.
+1. Once you've logged in, navigate to the [market page](https://sc-market.space/#/market), click **Create Listing**.
 2. Next, begin filling out the form, starting with the Title and Description.
 3. Select the item type
 4. Choose how many of the item are available
