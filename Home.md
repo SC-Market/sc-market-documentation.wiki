@@ -29,4 +29,5 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 
 # Contracting
 - [Contracts](https://github.com/henry232323/sc-market/wiki/Contracts)
+- [Open Contracts](https://github.com/henry232323/sc-market/wiki/Open-Contracts)
 - [Registering a Contractor]
