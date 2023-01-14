@@ -28,5 +28,5 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 - [Creating a Market Listing](https://github.com/henry232323/sc-market/wiki/Creating-a-Market-Listing)
 
 # Contracting
-- [Contracts]
+- [Contracts](https://github.com/henry232323/sc-market/wiki/Contracts)
 - [Registering a Contractor]
