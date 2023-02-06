@@ -38,8 +38,8 @@ These contracts can be tailored to the specific needs of your org depending on t
 
 # How to Contract a User
 
-1. Navigate to the page of the user you want to contract (e.g. [Khuzdul](https://sc-market.space/#/user/Khuzdul)
-2. Follow the same instructions as the [How to Contract a Contractor](#How to Contract a Contractor) section
+1. Navigate to the page of the user you want to contract (e.g. [Khuzdul](https://sc-market.space/#/user/Khuzdul))
+2. Follow the same instructions as the [How to Contract a Contractor](#How-to-Contract-a-Contractor) section
 
 # Order Templates
 
