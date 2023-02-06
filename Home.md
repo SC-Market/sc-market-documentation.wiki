@@ -25,6 +25,7 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 - [How to Verify Your Account](https://github.com/henry232323/sc-market/wiki/How-to-Verify-Your-Account)
 
 # Market
+- [About the Market](https://github.com/henry232323/sc-market/wiki/The-Market)
 - [Creating a Market Listing](https://github.com/henry232323/sc-market/wiki/Creating-a-Market-Listing)
 
 # Contracting
