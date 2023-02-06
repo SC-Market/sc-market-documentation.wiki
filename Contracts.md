@@ -32,7 +32,7 @@ These contracts can be tailored to the specific needs of your org depending on t
 
 2. Fill out the details, fields marked with a * are mandatory
 3. Hit submit
-4. Details for orders you submit will appear in the **Work Orders** page, see [Viewing Orders I've Placed](#Viewing-Orders-Ive-Placed]
+4. Details for orders you submit will appear in the **Work Orders** page, see [Viewing Orders I've Placed](#Viewing-Orders-I've-Placed]
 
 # How to Contract a User
 
