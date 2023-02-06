@@ -32,3 +32,4 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 - [Open Contracts](https://github.com/henry232323/sc-market/wiki/Open-Contracts)
 - [Registering a Contractor](https://github.com/henry232323/sc-market/wiki/Registering-a-Contractor)
 - [Order Templates](https://github.com/henry232323/sc-market/wiki/Create-an-Order-Template)
+- [Viewing My Orders](https://github.com/henry232323/sc-market/wiki/Viewing-My-Orders)
