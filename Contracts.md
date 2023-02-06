@@ -44,6 +44,8 @@ Details for orders you submit will appear in the **Work Orders** page. From here
 
 ![work orders](https://user-images.githubusercontent.com/14969260/216873134-00603e5d-d5e4-470c-ad2b-e740f44144f7.png)
 
+# Viewing Orders Placed to Me
+See [Viewing My Orders](https://github.com/henry232323/sc-market/wiki/Viewing-My-Orders)
 
 # Order Templates
 
