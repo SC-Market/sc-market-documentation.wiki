@@ -32,14 +32,18 @@ These contracts can be tailored to the specific needs of your org depending on t
 
 2. Fill out the details, fields marked with a * are mandatory
 3. Hit submit
-4. Details for orders you submit will appear in the **Work Orders** page
-![work orders](https://user-images.githubusercontent.com/14969260/216873134-00603e5d-d5e4-470c-ad2b-e740f44144f7.png)
-
+4. Details for orders you submit will appear in the **Work Orders** page, see [Viewing Orders I've Placed](viewing-orders-ive-placed]
 
 # How to Contract a User
 
 1. Navigate to the page of the user you want to contract (e.g. [Khuzdul](https://sc-market.space/#/user/Khuzdul))
 2. Follow the same instructions as the [How to Contract a Contractor](#How-to-Contract-a-Contractor) section
+
+# Viewing Orders I've Placed
+Details for orders you submit will appear in the **Work Orders** page. From here you can view current and past orders.
+
+![work orders](https://user-images.githubusercontent.com/14969260/216873134-00603e5d-d5e4-470c-ad2b-e740f44144f7.png)
+
 
 # Order Templates
 
