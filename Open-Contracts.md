@@ -7,6 +7,12 @@ The Open Contracts page will display all public contracts.
 
 # Applying to a Contract
 
+1. Find an open contract using the above steps
+2. Make sure to select who you want to apply on behalf of. This can be done on the sidebar. You may apply either as an individual or as a contractor. If you have a contractor selected on the sidebar, you will apply on behalf of that org.
+3. Enter a message and hit **Apply**
+![contract apply](https://user-images.githubusercontent.com/14969260/216871631-30a03447-5762-4c95-906d-e3a728c7f0a8.png)
+
+
 # Creating an Open Contract
 
 1. To create an Open Contract, navigate to the **Work Orders** tab on the sidebar.
