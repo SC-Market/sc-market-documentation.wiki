@@ -43,4 +43,6 @@ These contracts can be tailored to the specific needs of your org depending on t
 
 # Order Templates
 
-## How to Create an Order Template
+Order templates allow you to define a set of default entries for the questions in the order creation form. Using these you can lay out the specific services you might offer, and use templates in the description to ask about details you will need in order to fulfill an order.
+
+## [How to Create an Order Template](https://github.com/henry232323/sc-market/wiki/Create-an-Order-Template)
