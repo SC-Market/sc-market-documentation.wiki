@@ -1,0 +1,3 @@
+Add the official [SC Market Discord Bot](https://discord.com/oauth2/authorize?client_id=868709691469987860&scope=bot&permissions=363461610560) to your server to automatically receive direct messages when an order is placed with you or assigned to you.
+
+Additionally, Discord webhooks can be configured to automatically fire whenever an order is placed with you. These can be managed from [your settings](https://sc-market.space/settings) for orders made to you, or from your [org manage page](https://sc-market.space/org/manage) for orders placed to your org.
