@@ -35,3 +35,7 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 - [Order Templates](https://github.com/henry232323/sc-market/wiki/Create-an-Order-Template)
 - [Viewing My Orders](https://github.com/henry232323/sc-market/wiki/Viewing-My-Orders)
 - [Managing an Order](https://github.com/henry232323/sc-market/wiki/Managing-an-Order)
+
+# Discord Integration
+- [Getting Notified About Orders](https://github.com/henry232323/sc-market/wiki/Discord-Notifications)
+- [Communicating with Buyers and Sellers](https://github.com/henry232323/sc-market/wiki/Communicating-with-Buyers)
