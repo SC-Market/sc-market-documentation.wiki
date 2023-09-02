@@ -38,4 +38,4 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 
 # Discord Integration
 - [Getting Notified About Orders](https://github.com/henry232323/sc-market/wiki/Discord-Notifications)
-- [Communicating with Buyers and Sellers](https://github.com/henry232323/sc-market/wiki/Communicating-with-Buyers)
+- [Communicating with Buyers and Sellers](https://github.com/henry232323/sc-market/wiki/Communicating-with-Buyers-and-Sellers)
