@@ -37,5 +37,5 @@ For support with the tool, either open an issue here or visit our [Discord suppo
 - [Managing an Order](https://github.com/henry232323/sc-market/wiki/Managing-an-Order)
 
 # Discord Integration
-- [Getting Notified About Orders](https://github.com/henry232323/sc-market/wiki/Discord-Notifications)
+- [Getting Notified About Orders](https://github.com/henry232323/sc-market/wiki/Getting-Notified-About-Orders)
 - [Communicating with Buyers and Sellers](https://github.com/henry232323/sc-market/wiki/Communicating-with-Buyers-and-Sellers)
