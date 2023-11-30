@@ -11,7 +11,11 @@ As of now, only logging in with Discord is supported. Once you have logged in yo
 If your settings page is not already open, follow this diagram to proceed to your settings
 ![discord authorize](https://user-images.githubusercontent.com/14969260/211946758-e3c65c5e-dbd1-443b-94d1-fab3784c089e.png)
 
-4. Enter your **RSI Handle** (Not community moniker if they are different)
+4. Enter your **RSI Handle** 
+![handle](https://github.com/henry232323/sc-market/assets/14969260/313613ed-119b-4c5b-a145-6de0df0888b4)
+(Not community moniker if they are different)
+
+
 5. Click **Copy Code and Open Profile**
 The code has been copied to your clipboard and can be pasted later with Ctrl + V or Right click + Paste 
 
